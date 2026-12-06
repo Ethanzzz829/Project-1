@@ -35,19 +35,9 @@ Each pixel has three color values. The biggest change to any one value was **1 o
 
 ## What changed in the picture?
 
-These screenshots show the original, the encoded copy and a difference map. The map multiplies each absolute difference by 255 so a one-step change shows up brightly. Black means all three values stayed the same.
+The copies looked much like the original. To see where the colors changed, I used the script to multiply each absolute difference by 255. On the resulting maps, unchanged pixels stayed black and even a one-step change showed up brightly.
 
-![Short message comparison showing a few bright marks at the upper left](short-comparison.png)
-
-The short message fits in the first 35 pixels. Look at the top left of the otherwise black panel.
-
-![Repeated message comparison showing vertical stripes in the top third of the difference map](repeat-comparison.png)
-
-The repeated phrase leaves stripes. Each row holds 768 bits, exactly 12 copies of the 64-bit phrase, so the message pattern lines up from row to row.
-
-![Mixed letters comparison showing scattered colors across the top third of the difference map](mixed-comparison.png)
-
-Both long messages reach the same point in the picture. The mixed letters leave a speckled pattern. In the middle panel, the boundary where the message ends is hard to see.
+The short message and its header fit in the first 35 pixels. Both long messages covered about a third of the picture, but their difference maps looked quite different. The repeated phrase left vertical stripes because each row holds 768 bits, exactly 12 copies of the 64-bit phrase. The same bits lined up from row to row. The mixed letters left a speckled pattern instead.
 
 ## Why did the file sizes differ?
 
